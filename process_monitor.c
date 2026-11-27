@@ -7,7 +7,8 @@
 
 void mostrar_info_sistema() {
     printf("=== Monitor de Procesos del Sistema ===\n");
-    
+    printf("Versión: 1.0\n");
+
     structpasswd *pw = getpwuid(getuid());
     if (pw) {
         printf("Usuario: %s\n", pw->pw_name);
